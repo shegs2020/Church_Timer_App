@@ -1,0 +1,6 @@
+{
+  "variant": "tint",
+  "appearance": "system",
+  "primary": "hsl(230, 50%, 40%)",
+  "radius": 0.5
+}
